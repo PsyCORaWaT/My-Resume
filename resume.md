@@ -1,5 +1,5 @@
 # Abhay Rawat
-📞 +91-9015448063 | ✉️ rawatabhay1211@gmail.com   | github.com/PsyCORaWaT/My-Resume
+📞 +91-9015448063 | ✉️ rawatabhay1211@gmail.com   | [github.com/PsyCORaWaT/My-Resume](https://github.com/PsyCORaWaT/My-Resume/blob/main/resume.md)
 📍 Bhoranj, Himachal Pradesh  
 
 ---------
